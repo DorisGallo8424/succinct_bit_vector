@@ -1,6 +1,6 @@
 [project]
 name = "succinct-bit-vector"
-version = "0.1.0"
+version = "0.1.1"
 description = "Bit vector backed by a Python int, with rank and select queries in O(1)."
 requires-python = ">=3.10"
 dependencies = []
