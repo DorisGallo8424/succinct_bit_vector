@@ -25,3 +25,10 @@ Many succinct data structure libraries maintain a rank index (superblocks) to ma
 - `rank(index)` is inclusive of `index`.
 - `select(n)` is 0-based: `select(0)` returns the first 1.
 - Bits beyond the declared length in the constructor are masked out.
+
+## Performance
+
+The window keeps a bounded buffer, so `push` is constant time and memory does not
+grow with the length of the stream. `peak` and `trough` are linear in the window
+size, which is the trade that keeps `push` cheap.
+
